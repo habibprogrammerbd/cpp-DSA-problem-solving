@@ -49,6 +49,7 @@ inline void YES() { cout << "YES\n"; }
 inline void NO() { cout << "NO\n"; }
 
 // ---------------- Solve ----------------
+
 void solve()
 {
     int n;
@@ -64,6 +65,7 @@ void solve()
         ans[i] = a[i] - b[i];
 
     sort(all(ans));
+    int m = accumulate
 
     // fl(i,n) cout << ans[i] << " ";
     int i = 0, j = n - 1;
@@ -90,4 +92,25 @@ signed main()
     solve();
 
     return 0;
+}
+
+
+
+
+
+
+
+
+
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+ int t;
+ cin>>t;
+ for(int i=0;i<t;i++){
+     int x1,y1,x2,y2;
+     cin>>x1>>y1>>x2>>y2;
+     cout<<minMoves(x1,x2,y1,y2)<<endl;
+ }
 }

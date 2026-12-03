@@ -56,7 +56,9 @@ void solve()
     sort(all(s));
 
     for (auto x : s)
-        cout << x << " ";
+        cout << x << " 
+        ";
+        break;
 }
 
 signed main()
@@ -64,6 +66,7 @@ signed main()
     fast_io
 
     solve();
+    set<int> st;st.insert
 
     return 0;
 }
