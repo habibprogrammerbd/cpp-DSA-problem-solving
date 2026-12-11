@@ -2,3 +2,13 @@ output.txt
 input.txt
 sys.txt
 *.out
+.cph/
+.vscode/
+*.out
+game
+m
+ou
+output/
+Different_Neighbor
+A_Nastia_and_Nearly_Good_Numbers
+B_Relatively_Prime_Pairs
