@@ -25,6 +25,9 @@ void solve()
     for (int i = 0; i < n; i++)
         cin >> a[i];
 
+
+    
+
     vector<ll> pre(n + 1, 1), suf(n + 1, 1);
 
     for (int i = 0; i < n; i++)

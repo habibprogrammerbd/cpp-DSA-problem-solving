@@ -78,6 +78,9 @@ void solve()
         cout << "Bob\n";
     else
         cout << "Alice\n";
+
+
+        
 }
 
 signed main()
